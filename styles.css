@@ -1,0 +1,25 @@
+/* Your CSS goes here! */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+}
+
+body {
+    background-color: lightcyan;
+}
+
+.navbar {
+    background-color: black;
+}
+
+#about_me {
+    background-image: url("mountains.webp");
+    height: 100%;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+}
